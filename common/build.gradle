@@ -1,0 +1,5 @@
+// Plain library: the canonical messages (records) and channel names that services exchange.
+// No Spring Boot plugin, so it builds a normal jar that other modules can depend on.
+plugins {
+    id 'java-library'
+}

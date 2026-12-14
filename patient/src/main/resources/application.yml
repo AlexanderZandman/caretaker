@@ -1,0 +1,24 @@
+server:
+  port: 8086
+
+spring:
+  application:
+    name: patient
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+    template:
+      reply-timeout: 5s
+
+caretaker:
+  fhir:
+    base-url: http://localhost:8090/fhir
+    seed-on-startup: true
+  profile:
+    cache-ttl: 5m
+
+logging:
+  level:
+    eai.caretaker: DEBUG

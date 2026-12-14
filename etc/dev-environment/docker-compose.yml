@@ -1,0 +1,13 @@
+services:
+  rabbitmq:
+    image: rabbitmq:4-management
+    ports:
+      - "5672:5672"     # AMQP
+      - "15672:15672"   # management UI
+
+  fhir:
+    image: hapiproject/hapi:latest
+    ports:
+      - "8090:8080"     # FHIR API: http://localhost:8090/fhir
+    environment:
+      hapi.fhir.fhir_version: R4

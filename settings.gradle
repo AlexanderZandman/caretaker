@@ -1,1 +1,6 @@
 rootProject.name = 'caretaker'
+
+include 'common'
+include 'patient'
+include 'environment'
+include 'riskassessment'
